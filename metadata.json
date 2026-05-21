@@ -1,0 +1,6 @@
+{
+  "name": "YouTube Video Downloader",
+  "description": "Download YouTube videos as MP3 or MP4 with custom quality formats, resolutions, and auditory bitrates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
